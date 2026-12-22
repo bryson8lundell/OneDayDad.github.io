@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Indoor Winter Activities for Kids at Home | Logan Dad Guide</title>
+  <meta name="description" content="Simple indoor winter activities for kids using things you already have at home.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">Logan Dad Guide</a>
+  </header>
+  <main>
+    <h1>Indoor Winter Activities for Kids at Home</h1>
+    <p>It's cold, it's dark early and someone just used the couch as a trampoline. Here are a few ideas that use stuff you already have. Pick the ones that fit your kids' ages and stay close by.</p>
+
+    <h2>Painter's tape road</h2>
+    <p>Tape a road across the floor and let the toy cars loose. Add a parking lot if you're feeling fancy.</p>
+
+    <h2>Blanket fort reading night</h2>
+    <p>Two chairs, one blanket and a flashlight. Dinner in the fort is optional and messy.</p>
+
+    <h2>Sock basketball</h2>
+    <p>Roll up socks, grab a laundry basket and keep score. Trash talk stays family friendly.</p>
+
+    <h2>Kitchen helper hour</h2>
+    <p>Let them wash veggies, stir batter or build their own mini pizzas.</p>
+
+    <p>[Add your own story: which one did your kids love, and which one flopped?]</p>
+  </main>
+  <footer>Logan Dad Guide</footer>
+</body>
+</html>
